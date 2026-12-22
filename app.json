@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Habit Tracker",
+    "slug": "habit-tracker",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.rahulraj.habittracker"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5b42c05d-9d47-4bfd-8f9d-9ba258b446b8"
+      }
+    }
+  }
+}
